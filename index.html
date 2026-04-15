@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do What You Love</title>
+    <style>
+        /* Reset margins and ensure the page takes up the full screen */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Container for the background image */
+        .background-container {
+            height: 100vh; /* 100% of the viewport height */
+
+            /* Green landscape with blue sky image */
+            background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1920&auto=format&fit=crop');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover; /* Ensures the image covers the whole screen */
+
+            /* Flexbox properties to center the child text element */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Styling for the text */
+        .centered-text {
+            color: #ffffff;
+            font-size: 5rem;
+            font-weight: bold;
+            text-align: center;
+            letter-spacing: 2px;
+
+            /* Heavy text shadow makes it readable over any background color */
+            text-shadow:
+                3px 3px 6px rgba(0, 0, 0, 0.8),
+                -1px -1px 4px rgba(0, 0, 0, 0.5);
+
+            /* A little padding just in case the screen gets very small */
+            padding: 20px;
+        }
+
+        /* Responsive adjustment for smaller screens */
+        @media (max-width: 768px) {
+            .centered-text {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-container">
+        <div class="centered-text">DO WHAT YOU LOVE!</div>
+    </div>
+</body>
+</html>
+
